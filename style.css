@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #1a1a1a;
+    color: white;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.game-container {
+    text-align: center;
+    background-color: #2a2a2a;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.3);
+}
+
+.game-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.score, .lives {
+    background-color: #333;
+    padding: 5px 15px;
+    border-radius: 5px;
+    border: 2px solid #00ff00;
+}
+
+#gameCanvas {
+    border: 3px solid #00ff00;
+    background-color: #0a0a0a;
+    display: block;
+    margin: 0 auto;
+}
+
+.game-controls {
+    margin-top: 15px;
+}
+
+.game-controls p {
+    margin: 10px 0;
+    color: #00ff00;
+}
+
+button {
+    background-color: #00ff00;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+button:hover {
+    background-color: #00cc00;
+    transform: scale(1.05);
+}
+
+.game-over {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.9);
+    padding: 30px;
+    border-radius: 10px;
+    border: 3px solid #ff0000;
+    text-align: center;
+}
+
+.game-over h2 {
+    color: #ff0000;
+    margin-top: 0;
+}
+
+.game-over p {
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+/* 添加像素字体效果 */
+@font-face {
+    font-family: 'PixelFont';
+    src: url('data:font/woff2;base64,') format('woff2');
+}
+
+body {
+    image-rendering: pixelated;
+    image-rendering: -moz-crisp-edges;
+    image-rendering: crisp-edges;
+}
